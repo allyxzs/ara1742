@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: |
+          chmod +x bin/ara1742
+          ./bin/ara1742 --version
+          python3 -m unittest discover -s tests -v
+      - name: Deterministic demo and example
+        run: |
+          ./bin/ara1742 demo
+          ./bin/ara1742 log exemplo/routes.json
+      - name: Deterministic chart
+        run: |
+          ./bin/ara1742 grafico /tmp/ara1742-grafico.svg
+          diff assets/grafico.svg /tmp/ara1742-grafico.svg
