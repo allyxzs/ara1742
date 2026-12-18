@@ -1,0 +1,53 @@
+{
+  "routes": [
+    {
+      "name": "Linha do Sol",
+      "grade": 6.0,
+      "attempts": 2,
+      "sent": true,
+      "heightM": 28
+    },
+    {
+      "name": "Fissura Central",
+      "grade": 6.5,
+      "attempts": 4,
+      "sent": true,
+      "heightM": 35
+    },
+    {
+      "name": "Teto Amarelo",
+      "grade": 7.0,
+      "attempts": 9,
+      "sent": false,
+      "heightM": 22
+    },
+    {
+      "name": "Aresta Fina",
+      "grade": 6.2,
+      "attempts": 1,
+      "sent": true,
+      "heightM": 30
+    },
+    {
+      "name": "Dihedro Azul",
+      "grade": 6.8,
+      "attempts": 6,
+      "sent": true,
+      "heightM": 40
+    },
+    {
+      "name": "Projeto Vertical",
+      "grade": 7.2,
+      "attempts": 12,
+      "sent": false,
+      "heightM": 25
+    },
+    {
+      "name": "Via do Lago",
+      "grade": 5.8,
+      "attempts": 1,
+      "sent": true,
+      "heightM": 18
+    }
+  ]
+}
